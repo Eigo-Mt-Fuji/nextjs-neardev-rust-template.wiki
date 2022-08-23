@@ -1,6 +1,11 @@
 - Redux設計のコツを理解する
     - Redux Fundamentals - how Redux works - https://redux.js.org/tutorials/fundamentals/part-1-overview
         - Part1: Minimal Redux Example
+            - Point
+                - reducer function
+The reducer receives two arguments, the current state and an action object describing what happened. When the Redux app starts up, we don't have any state yet, so we provide the initialState as the default value for this reducer:
+
+
             - Prerequirements
                 - Familiarity with HTML & CSS.
                 - Familiarity with ES6 syntax and features
