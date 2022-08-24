@@ -182,34 +182,7 @@
 - アプリケーション特性の確認
   - 部分再描画頻度
 
-## ライブラリ選定軸 
-
-- [freecodecamp.org - the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49](https://www.freecodecamp.org/news/the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49) 
-- [個人和訳 - qiita](https://qiita.com/rana_kualu/items/6e5a9b3bf7f9236ac3c6#features)
-
-  - Features - 特徴: A: これまでできなかったことができるようになった。 / B: 同じことをより良くできるようになった。 / C: 今よりもできることが減った。
-  - Stability - 安定性 A: バグが少なく、デバッグや開発が容易になった。 / B: ソフトウェアの安定性には影響しなかった。 / C: 導入したことによってバグが増えた。
-  - Performance - パフォーマンス・処理性能 A: 軽量、読み込みが軽い、パフォーマンスが向上した。 / B: パフォーマンスには影響しなかった。 / C: 導入したことによって遅くなった。
-  - Package Ecosystem - 周辺エコシステム
-  - Community - ライブラリの開発・運営を支えるコミュニティ
-  - Learning Curve - 学習コストラーニングカーブ
-  - Documentation - ドキュメンテーション
-  - Tooling - 整備された開発ツール
-  - Track Record - 実績
-  - Team - 開発者の組織・体制。そのライブラリの背後に誰がいるか
-  - Compatibility - 互換性
-  - Momentum - 勢い
- 
-  - Price/License
-    - 利用料金
-    - ライセンス
-
-  - パッケージサイズ
-  - 処理速度
-  - メンテナンス頻度
-  - 利用プロダクト数
-
-## Redux理解
+### Redux理解
 
 - Redux設計のコツを理解する
     - Redux Fundamentals - how Redux works - https://redux.js.org/tutorials/fundamentals/part-1-overview
@@ -284,3 +257,31 @@
     - "All", "Active", and "Completed" todos
   - Filtering based on selecting
     - one or more colors, and showing any todos whose tag that match those colors
+
+
+## ライブラリ選定軸 
+
+- [freecodecamp.org - the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49](https://www.freecodecamp.org/news/the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49) 
+- [個人和訳 - qiita](https://qiita.com/rana_kualu/items/6e5a9b3bf7f9236ac3c6#features)
+
+  - Features - 特徴: A: これまでできなかったことができるようになった。 / B: 同じことをより良くできるようになった。 / C: 今よりもできることが減った。
+  - Stability - 安定性 A: バグが少なく、デバッグや開発が容易になった。 / B: ソフトウェアの安定性には影響しなかった。 / C: 導入したことによってバグが増えた。
+  - Performance - パフォーマンス・処理性能 A: 軽量、読み込みが軽い、パフォーマンスが向上した。 / B: パフォーマンスには影響しなかった。 / C: 導入したことによって遅くなった。
+  - Package Ecosystem - 周辺エコシステム
+  - Community - ライブラリの開発・運営を支えるコミュニティ
+  - Learning Curve - 学習コストラーニングカーブ
+  - Documentation - ドキュメンテーション
+  - Tooling - 整備された開発ツール
+  - Track Record - 実績
+  - Team - 開発者の組織・体制。そのライブラリの背後に誰がいるか
+  - Compatibility - 互換性
+  - Momentum - 勢い
+
+- 個人の感想・評価軸イメージ
+  - Price/License
+    - 利用料金
+    - ライセンス
+  - パッケージサイズ
+  - 処理速度
+  - メンテナンス頻度
+  - 利用プロダクト数
