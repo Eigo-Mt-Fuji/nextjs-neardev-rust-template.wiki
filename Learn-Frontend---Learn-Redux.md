@@ -1,12 +1,6 @@
 ## Frontend設計・実装ツリー
 
-### UI部品
-
-- UIライブラリ
-  - React-Bootstrap
-  - Semantic UI
-  - Styled Components
-  - material-ui
+### UI
 
 - コンポーネント種別 Material UIで学ぶコンポーネント種別リスト https://high-career.jp/2022/03/08/material/
   - Layout: レイアウトのためのコンポーネント 
@@ -102,64 +96,85 @@
 |Transitions | TransitionはUIを簡単に表現する手助けをします。|
 |useMediaQuery | ReactのCSSメディアクエリフックです。CSSのメディアクエリとクエリが一致するかどうかに基づいてコンポーネントをレンダリングします。|
 
-- スタイリングライブラリ
+### スタイリングライブラリ
   - Emotion CSS
   - Tailwind CSS
   - Plain CSS
 
-- インテグレーション
-  - プロトコル
-    - GraphQL
-    - RESTful
-    - gRPC
-    - Websockets
-  - サービス
-    - Auth0
-    - GraphCMS
-    - GoogleAnalytics
-    - SmartContracts
-- 状態管理
-  - React.useContext
-    - 「部分再描画頻度」が低いアプリケーションに最適
-    - サーバーサイドから得られた値を表示するだけ、という場合は特に効果が高い
-    - そもそもSPAサイトでグローバル状態管理が前提として発生しない場合の、緊急対処法としても有効(※妥協)
-  - React-Redux
-    - 広く利用されるReduxフレームワークのReact版。最近はReact Hooksの台頭により棲み分けが進む(衰退..?)
-    - 大規模なアプリケーションに適しているとの声。
-      - 一連の概念を把握するのに一定の壁がある。Action,Dispatcher,Store(Reducer/State)。
-    - redux-saga
-  - Recoil(Facebook製のReact状態管理ライブラリ)
-    - React公式の、実験段階の、状態管理ライブラリ。
-      - モチベーション https://recoiljs.org/docs/introduction/motivation
-        - Reactに搭載されるのstateおよびcontextの課題解決
-          - Component state can only be shared by pushing it up to the common ancestor(共通の祖先にプッシュすることによってのみ共有できます)
-            - but this might include a huge tree that then needs to re-render.
+### インテグレーション
+
+- プロトコル
+  - GraphQL
+  - RESTful
+  - gRPC
+  - Websockets
+- サービス
+  - Auth0
+  - GraphCMS
+  - GoogleAnalytics
+  - SmartContracts
+
+### 状態管理
+
+- React.useContext
+  - 「部分再描画頻度」が低いアプリケーションに最適
+  - サーバーサイドから得られた値を表示するだけ、という場合は特に効果が高い
+  - そもそもSPAサイトでグローバル状態管理が前提として発生しない場合の、緊急対処法としても有効(※妥協)
+
+- React-Redux(後述)
+  - 広く利用されるReduxフレームワークのReact版。最近はReact Hooksの台頭により棲み分けが進む(衰退..?)
+  - 大規模なアプリケーションに適しているとの声。
+    - 一連の概念を把握するのに一定の壁がある。Action,Dispatcher,Store(Reducer/State)。
+      - redux-saga
+        - redux-saga は Redux ミドルウェアとして実装されているため、スレッドはメインアプリケーションからのアクションに応じて起動、一時停止、中断が可能
+          - 副作用を個別に実行する独立したスレッドのような動作イメージ
+            - 副作用というのは
+              - データ通信などの非同期処理
+              - ブラウザキャッシュへのアクセス
+              - のようなピュアではない処理
+            - なぜ必要?
+              - easier to manage
+              - more efficient to execute
+              - easy to test
+              - and better at handling failures
+
+- Recoil(Facebook製のReact状態管理ライブラリ)
+  - 実験段階の、状態管理ライブラリ。一応、RecoilはReact公式。
+    - モチベーション https://recoiljs.org/docs/introduction/motivation
+      - Reactに搭載されるのstateおよびcontextの課題解決
+        - Component state can only be shared by pushing it up to the common ancestor(共通の祖先にプッシュすることによってのみ共有できます)
+          - but this might include a huge tree that then needs to re-render.
           - not an indefinite set of values each with its own consumers
-            - 不定値の集合とは?
-              - 変数に値が代入なければ, 当然その変数にどのような値が入っているかわからない
+        - 不定値の集合とは?
+          - 変数に値が代入なければ, 当然その変数にどのような値が入っているかわからない
             - difficult to code-split the top of the tree (where the state has to live) from the leaves of the tree
               - 枝葉の要素がstateを使用してる場合上位層のコードを分割しづらい
-    - MobX - https://mobx.js.org/README.html
-      - principle that the most commonly used concepts are introduced before specialized information. This applies to the headings in the table of concepts as well as the pages under those headings.
-        - Observable state
-        - Actions
-        - Computeds
-        - Reactions
-    - jotai - https://jotai.org/
-      - Jotai takes a bottom-up approach to React state management with an atomic model inspired by Recoil
-- 状態管理とアプリケーション要件・特性
-  - Read要件
-    - 「Read要件」の多いアプリケーション
-      - ニュースサイトなどのメディア媒体
-      - 画面単位で責務が切り替わるショッピングサイト
-      - 技術ブログなど
-  - Write要件
-    - 「Write要件」の多いアプリケーション
-      - SaaS のダッシュボード
-      - ユーザー編集の伴うアプリケーション
-      - 社内インナーツール
-  - アプリケーション特性の確認
-    - 部分再描画頻度
+
+- MobX - https://mobx.js.org/README.html
+  - principle that the most commonly used concepts are introduced before specialized information. This applies to the headings in the table of concepts as well as the pages under those headings.
+    - Observable state
+    - Actions
+    - Computeds
+    - Reactions
+
+- jotai - https://jotai.org/
+  - Jotai takes a bottom-up approach to React state management with an atomic model inspired by Recoil
+
+### 状態管理とアプリケーション要件・特性
+
+- Read要件
+  - 「Read要件」の多いアプリケーションイメージ
+    - ニュースサイトなどのメディア媒体
+    - 画面単位で責務が切り替わるショッピングサイト
+    - 技術ブログなど
+- Write要件
+  - 「Write要件」の多いアプリケーションイメージ
+    - SaaS のダッシュボード
+    - ユーザー編集の伴うアプリケーション
+    - 社内インナーツール
+
+- アプリケーション特性の確認
+  - 部分再描画頻度
 
 ## ライブラリ選定軸 
 
