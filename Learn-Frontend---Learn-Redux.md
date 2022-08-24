@@ -230,11 +230,9 @@
         - stateの粒度・単位
         - スタンダードなディレクトリ構成
 
-## React-Reduxやってみる
+### React-Redux理解(やってみる)
 
-- Next.jsで
-
-### Requirements
+#### Requirements
 
 - The UI should consist of three main sections:
   - An input box to let the user type in the text of a new todo item
@@ -257,7 +255,6 @@
     - "All", "Active", and "Completed" todos
   - Filtering based on selecting
     - one or more colors, and showing any todos whose tag that match those colors
-
 
 ## ライブラリ選定軸 
 
