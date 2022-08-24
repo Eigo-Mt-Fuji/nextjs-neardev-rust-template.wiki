@@ -6,6 +6,4 @@
 
 - [Rust Playground](https://play.rust-lang.org/)
 
-- [crates.io - cargo2junit](https://crates.io/crates/cargo2junit)
-
 - [zenn.dev - 基礎練習スクラップ](https://zenn.dev/efgriver/scraps/c3f9f1e6669769)
