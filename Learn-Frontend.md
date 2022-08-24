@@ -1,7 +1,8 @@
-### UIコンポーネント
+## UIコンポーネント
 
-- コンポーネント種別 Material UIで学ぶコンポーネント種別リスト https://high-career.jp/2022/03/08/material/
-  - Layout: レイアウトのためのコンポーネント 
+- [Material UIで学ぶコンポーネント種別リスト](https://high-career.jp/2022/03/08/material/)
+
+- Layout: レイアウトのためのコンポーネント 
 
    |Component|Description|
    |:----:|:----|
@@ -11,7 +12,7 @@
    | Stack | スタックはレイアウトを管理するコンポーネントです。直下の子要素が管理対象。垂直または水平に並べる。子要素同士の間に余白や仕切りをつける |
    | Image List | イメージリストはグリッド状に整頓された画像を表示するコンポーネント。基本となる全ての画像が同じ大きさで表示されるリストの他、特定の画像を強調して表現することも可能 |
 
-  - Inputs: 入力のためのコンポーネント 
+- Inputs: 入力のためのコンポーネント 
 
 | Component | Description | 
 |:----:|:----| 
@@ -30,7 +31,7 @@
 | Toggle Button | トグルボタンは関連するオプションをグループ化できます。グループ化されたオプションは1つだけ選択することが可能なもの、複数のオプションを選択することが可能なものがあります。|
 
 
-  - Navigation: ナビゲーションに関するコンポーネント 
+- Navigation: ナビゲーションに関するコンポーネント 
 
 | Component | Description |
 |:--:|:--|
@@ -44,7 +45,7 @@
 | Stepper | ステッパーは番号が付けられたステップを通じて、進行状況を伝えるコンポーネントです。ウィザードのような役目を果たします。| 
 | Tabs | タブを使用すると簡単に表示したいビューを探して切り替えられます。表示したい情報が載っているタブを選択すると表示される情報が切り替わります。| 
 
-  - Surfaces: 任意のコンポーネントを載せるためのコンポーネント
+- Surfaces: 任意のコンポーネントを載せるためのコンポーネント
 
 | Component | Description |
 |:--:|:--|
@@ -53,7 +54,7 @@
 | Card | カードはひとつのコンテンツと関係する動きや情報をまとめて表示できます。関連している情報を読み込むことができる必要があります。| 
 | Paper | 紙のような質感をアプリケーションの背景に表現します。リサイズしたり、シャッフルしたり、複数の紙を扱っているかのように表示することができます。| 
 
-  - Feedback: フィードバックのためのコンポーネント
+- Feedback: フィードバックのためのコンポーネント
 
 |Component|Description|
 |:--:|:--|
@@ -64,7 +65,7 @@
 | Skeleton | データが読み込まれる前に仮のコンテンツ領域を確保して表示し、見ているユーザが不満を持ってしまうのを軽減します。|
 | Snackbar | 一時的に画面に簡単な通知を行います。このコンポーネントはトースト通知として知られています。|
 
-  - Data Display: データ表示のためのコンポーネント
+- Data Display: データ表示のためのコンポーネント
 
 |Component|Description|
 |:--:|:--| 
@@ -79,7 +80,7 @@
 | Tooltip | Tooltipはユーザが要素にカーソルを合わせたり、フォーカスしたり、タップしたりすると、その要素をクリックしたときに実行される機能が分かりやすく記載されたテキストを表示します。| 
 | Typography | Typographyを使うことでデザインとコンテンツを明確かつ効果的に表すことができます。| 
 
-  - Utils: 各種の便利なコンポーネント
+- Utils: 各種の便利なコンポーネント
 
 |Component|Description|
 |:--:|:--|
@@ -94,26 +95,36 @@
 |Transitions | TransitionはUIを簡単に表現する手助けをします。|
 |useMediaQuery | ReactのCSSメディアクエリフックです。CSSのメディアクエリとクエリが一致するかどうかに基づいてコンポーネントをレンダリングします。|
 
-### スタイリングライブラリ
+## スタイリング
 
-- Emotion CSS
-- Tailwind CSS
-- Plain CSS
+- ライブラリ
+  - Emotion CSS
+  - Tailwind CSS
+  - Plain CSS
 
-### インテグレーション
+- 設計
+  - CSS in JS
+    - Emotion
+    - StyledComponent
+  - CSSプリプロセッサ
+    - Stylus
+    - Sass
+
+## インテグレーション
 
 - プロトコル
   - GraphQL
   - RESTful
   - gRPC
   - Websockets
+
 - サービス
   - Auth0
   - GraphCMS
   - GoogleAnalytics
   - SmartContracts
 
-### 状態管理
+## 状態管理
 
 - React.useContext
   - 「部分再描画頻度」が低いアプリケーションに最適
@@ -159,7 +170,7 @@
 - jotai - https://jotai.org/
   - Jotai takes a bottom-up approach to React state management with an atomic model inspired by Recoil
 
-### 状態管理とアプリケーション要件・特性
+## 状態管理とアプリケーション要件・特性
 
 - Read要件
   - 「Read要件」の多いアプリケーションイメージ
@@ -175,7 +186,7 @@
 - アプリケーション特性の確認
   - 部分再描画頻度
 
-### Redux理解
+## Redux理解
 
 - Redux設計のコツを理解する
     - Redux Fundamentals - how Redux works - https://redux.js.org/tutorials/fundamentals/part-1-overview
@@ -223,9 +234,9 @@
         - stateの粒度・単位
         - スタンダードなディレクトリ構成
 
-### React-Redux理解(やってみる)
+## React-Redux理解(やってみる)
 
-#### Requirements
+### Requirements
 
 - The UI should consist of three main sections:
   - An input box to let the user type in the text of a new todo item
@@ -257,16 +268,15 @@
   - Features - 特徴: A: これまでできなかったことができるようになった。 / B: 同じことをより良くできるようになった。 / C: 今よりもできることが減った。
   - Stability - 安定性 A: バグが少なく、デバッグや開発が容易になった。 / B: ソフトウェアの安定性には影響しなかった。 / C: 導入したことによってバグが増えた。
   - Performance - パフォーマンス・処理性能 A: 軽量、読み込みが軽い、パフォーマンスが向上した。 / B: パフォーマンスには影響しなかった。 / C: 導入したことによって遅くなった。
-  - Package Ecosystem - 周辺エコシステム
-  - Community - ライブラリの開発・運営を支えるコミュニティ
-  - Learning Curve - 学習コストラーニングカーブ
-  - Documentation - ドキュメンテーション
-  - Tooling - 整備された開発ツール
-  - Track Record - 実績
-  - Team - 開発者の組織・体制。そのライブラリの背後に誰がいるか
-  - Compatibility - 互換性
-  - Momentum - 勢い
-
+  - Package Ecosystem - 周辺エコシステム A: ライブラリの問題点を解消する明確な解決策が存在し、よく文書化されている。 / B: ライブラリの問題点を解消する多くの解決策が乱立している、あるいは最近出始めた。 / C: パッケージエコシステムが存在しない。自作が必要。
+  - Community - ライブラリの開発・運営を支えるコミュニティ A: フォーラムやチャットの発言が毎日ある、GitHubのIssueが一日以内に対処される、Stack Overflowで質問にたくさん回答が付いている。 / B: フォーラムやチャットで時々反応がある。 / C: GitHub以外にコミュニティがない。
+  - Learning Curve - 学習コストラーニングカーブ A: 1日でコーディングを始めることができる。 / B: ものにするまでに一週間程度必要。 / C: 基礎を学ぶのに一週間以上かかる。
+  - Documentation - ドキュメンテーション A: ドキュメントサイト、スクリーンキャスト、サンプルプロジェクト、チュートリアル、APIドキュメントが完備されている。 / B: ReadmeとAPIドキュメントが用意されている。 / C: ライブラリの使い方を知るための唯一の方法は、そのコードを読むこと。
+  - Tooling - 整備された開発ツール A: ブラウザ拡張、エディタの対応、CLIユーティリティ、SaaSのうち二つ以上が存在する。 / B: 上記のいずれか一つが存在する。 / C: なにもない。
+  - Track Record - 実績 A: 4年以上生き残っている、大手企業や有名な開発者の導入実績がある。 / B: 1～4年の歴史がある、アーリーアダプタや中小企業の導入実績がある。 / C: 歴史が1年未満である、導入実績がない。
+  - Team - 開発者の組織・体制。そのライブラリの背後に誰がいるか A: 専門のオープンソースチームを持つ大手企業が開発している。 / B: 実績のある個人エンジニアの中規模チームが開発している。 / C: 個人で開発している。
+  - Compatibility - 互換性 A: アップデートは基本的に互換性があり、非推奨項目は警告を行い、互換性のない旧バージョンも最低2年は保守される。 / B: 互換性のないアップデートはあるが、移行ガイドが整備され、徐々に展開される。 / C: 互換性のないアップデートが頻繁にあり、適切なガイダンスがない。
+  - Momentum - 勢い A: 戦闘力9000以上だと…！？[1](https://qiita.com/rana_kualu/items/6e5a9b3bf7f9236ac3c6#fn1) Hacker Newsで取り上げられ、GitHubで数千の☆がつき、カンファレンスでよく話題に出たりする。 B: アーリーアダプタが食いつく、GitHubで数百の☆がつく。 C: 一人でひっそりと開発している。いつか見返してやる！いつの日か！
 - 個人の感想・評価軸イメージ
   - Price/License
     - 利用料金
