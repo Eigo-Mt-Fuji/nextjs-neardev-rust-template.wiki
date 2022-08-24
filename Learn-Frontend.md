@@ -1,8 +1,3 @@
-## 目次
-
-- UIコンポーネント
-
-
 ### UIコンポーネント
 
 - コンポーネント種別 Material UIで学ぶコンポーネント種別リスト https://high-career.jp/2022/03/08/material/
