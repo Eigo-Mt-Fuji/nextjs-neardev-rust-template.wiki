@@ -86,7 +86,11 @@
   - アプリケーション特性の確認
     - 部分再描画頻度
 
-## ライブラリ選定軸 - https://www.freecodecamp.org/news/the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49 - [qiita](https://qiita.com/rana_kualu/items/6e5a9b3bf7f9236ac3c6#features)
+## ライブラリ選定軸 
+
+- [freecodecamp.org - the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49](https://www.freecodecamp.org/news/the-12-things-you-need-to-consider-when-evaluating-any-new-javascript-library-3908c4ed3f49) 
+- [個人和訳 - qiita](https://qiita.com/rana_kualu/items/6e5a9b3bf7f9236ac3c6#features)
+
   - Features - 特徴: A: これまでできなかったことができるようになった。 / B: 同じことをより良くできるようになった。 / C: 今よりもできることが減った。
   - Stability - 安定性 A: バグが少なく、デバッグや開発が容易になった。 / B: ソフトウェアの安定性には影響しなかった。 / C: 導入したことによってバグが増えた。
   - Performance - パフォーマンス・処理性能 A: 軽量、読み込みが軽い、パフォーマンスが向上した。 / B: パフォーマンスには影響しなかった。 / C: 導入したことによって遅くなった。
