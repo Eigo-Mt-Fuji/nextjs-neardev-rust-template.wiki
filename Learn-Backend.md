@@ -15,13 +15,18 @@
     - https://github.com/Eigo-Mt-Fuji/fx-report
     - https://github.com/Eigo-Mt-Fuji/fx-report-api
 
+## Architecture
+
+- https://github.com/Eigo-Mt-Fuji/portfolio-2021/blob/main/docs/infra-2018.pdf
+- https://github.com/Eigo-Mt-Fuji/portfolio-2021/blob/main/docs/infra-2019.pdf
+- https://github.com/Eigo-Mt-Fuji/portfolio-2021/blob/main/docs/infra-2020.png
+- https://github.com/Eigo-Mt-Fuji/portfolio-2021/blob/main/docs/infra-2021.pdf
+- https://github.com/Eigo-Mt-Fuji/fx-report/wiki/2_%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3
+- https://github.com/Eigo-Mt-Fuji/awesome-1st-contract#%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E6%A7%8B%E6%88%90
+
 ## API
 
 ### GraphQL
-
-- Amplify
-
-- APIGateway
 
 - AppSync
   - 特徴
